@@ -1,0 +1,1864 @@
+{
+ "regions": {
+  "world": [
+   34.725,
+   32.015,
+   34.86,
+   32.15
+  ],
+  "north": [
+   34.7647,
+   32.0833,
+   34.8606,
+   32.1525
+  ],
+  "center": [
+   34.7565,
+   32.0538,
+   34.8101,
+   32.1079
+  ],
+  "east": [
+   34.781,
+   32.0289,
+   34.8182,
+   32.0859
+  ],
+  "south": [
+   34.7367,
+   32.0241,
+   34.7933,
+   32.0748
+  ]
+ },
+ "neighborhoods": [
+  {
+   "id": "glilot",
+   "en": "Glilot",
+   "he": "גלילות",
+   "region": "north",
+   "area": 1.09,
+   "borders": [
+    "tzukei-aviv"
+   ],
+   "latlng": [
+    32.14042,
+    34.79514
+   ],
+   "enNames": [
+    "Glilot",
+    "Gelilot"
+   ],
+   "heNames": [
+    "גלילות"
+   ]
+  },
+  {
+   "id": "tzukei-aviv",
+   "en": "Tzukei Aviv",
+   "he": "צוקי אביב",
+   "region": "north",
+   "area": 1.27,
+   "borders": [
+    "glilot",
+    "sde-dov",
+    "nofei-yam",
+    "ramat-aviv-gimel"
+   ],
+   "latlng": [
+    32.12942,
+    34.79077
+   ],
+   "enNames": [
+    "Tzukei Aviv",
+    "Tsukei Aviv"
+   ],
+   "heNames": [
+    "צוקי אביב"
+   ]
+  },
+  {
+   "id": "sde-dov",
+   "en": "Sde Dov",
+   "he": "שדה דב",
+   "region": "north",
+   "area": 1.34,
+   "borders": [
+    "tzukei-aviv",
+    "nofei-yam",
+    "tochnit-lamed",
+    "kochav-hatzafon",
+    "yarkon-park",
+    "tel-aviv-port"
+   ],
+   "latlng": [
+    32.11241,
+    34.78168
+   ],
+   "enNames": [
+    "Sde Dov",
+    "Sde Dov Airport"
+   ],
+   "heNames": [
+    "שדה דב",
+    "אזור שדה דב"
+   ]
+  },
+  {
+   "id": "nofei-yam",
+   "en": "Nofei Yam",
+   "he": "נופי ים",
+   "region": "north",
+   "area": 0.86,
+   "borders": [
+    "tzukei-aviv",
+    "sde-dov",
+    "tochnit-lamed",
+    "neve-avivim"
+   ],
+   "latlng": [
+    32.11745,
+    34.78958
+   ],
+   "enNames": [
+    "Nofei Yam"
+   ],
+   "heNames": [
+    "נופי ים"
+   ]
+  },
+  {
+   "id": "tochnit-lamed",
+   "en": "Tochnit Lamed",
+   "he": "תכנית ל'",
+   "region": "north",
+   "area": 0.89,
+   "borders": [
+    "sde-dov",
+    "nofei-yam",
+    "kochav-hatzafon",
+    "ramat-aviv"
+   ],
+   "latlng": [
+    32.10712,
+    34.78761
+   ],
+   "enNames": [
+    "Tochnit Lamed",
+    "Lamed",
+    "Program L",
+    "Plan L"
+   ],
+   "heNames": [
+    "תכנית ל'",
+    "תוכנית ל",
+    "תכנית ל"
+   ]
+  },
+  {
+   "id": "kochav-hatzafon",
+   "en": "Kochav HaTzafon",
+   "he": "כוכב הצפון",
+   "region": "north",
+   "area": 0.42,
+   "borders": [
+    "sde-dov",
+    "tochnit-lamed",
+    "ramat-aviv",
+    "tel-aviv-university",
+    "yarkon-park"
+   ],
+   "latlng": [
+    32.10089,
+    34.78777
+   ],
+   "enNames": [
+    "Kochav HaTzafon",
+    "Kokhav HaTsafon",
+    "Northern Star"
+   ],
+   "heNames": [
+    "כוכב הצפון"
+   ]
+  },
+  {
+   "id": "ramat-aviv-gimel",
+   "en": "Ramat Aviv Gimel",
+   "he": "רמת אביב ג'",
+   "region": "north",
+   "area": 1.1,
+   "borders": [
+    "tzukei-aviv",
+    "afeka",
+    "neve-avivim",
+    "tel-baruch-north",
+    "tel-baruch"
+   ],
+   "latlng": [
+    32.12626,
+    34.80228
+   ],
+   "enNames": [
+    "Ramat Aviv Gimel",
+    "Ramat Aviv C",
+    "Ramat Aviv G"
+   ],
+   "heNames": [
+    "רמת אביב ג'",
+    "רמת אביב ג"
+   ]
+  },
+  {
+   "id": "afeka",
+   "en": "Afeka",
+   "he": "אפקה",
+   "region": "north",
+   "area": 0.53,
+   "borders": [
+    "ramat-aviv-gimel",
+    "neve-avivim",
+    "tel-aviv-university",
+    "tel-baruch"
+   ],
+   "latlng": [
+    32.12059,
+    34.80615
+   ],
+   "enNames": [
+    "Afeka"
+   ],
+   "heNames": [
+    "אפקה"
+   ]
+  },
+  {
+   "id": "neve-avivim",
+   "en": "Neve Avivim",
+   "he": "נווה אביבים",
+   "region": "north",
+   "area": 0.78,
+   "borders": [
+    "nofei-yam",
+    "ramat-aviv-gimel",
+    "afeka",
+    "ramat-aviv",
+    "tel-aviv-university"
+   ],
+   "latlng": [
+    32.11748,
+    34.79737
+   ],
+   "enNames": [
+    "Neve Avivim"
+   ],
+   "heNames": [
+    "נווה אביבים",
+    "נוה אביבים"
+   ]
+  },
+  {
+   "id": "ramat-aviv",
+   "en": "Ramat Aviv",
+   "he": "רמת אביב",
+   "region": "north",
+   "area": 0.86,
+   "borders": [
+    "tochnit-lamed",
+    "kochav-hatzafon",
+    "neve-avivim",
+    "tel-aviv-university"
+   ],
+   "latlng": [
+    32.10851,
+    34.79656
+   ],
+   "enNames": [
+    "Ramat Aviv"
+   ],
+   "heNames": [
+    "רמת אביב"
+   ]
+  },
+  {
+   "id": "tel-aviv-university",
+   "en": "Tel Aviv University",
+   "he": "אוניברסיטת תל אביב",
+   "region": "north",
+   "area": 1.46,
+   "borders": [
+    "kochav-hatzafon",
+    "afeka",
+    "neve-avivim",
+    "ramat-aviv",
+    "expo",
+    "yarkon-park",
+    "tel-baruch",
+    "maoz-aviv"
+   ],
+   "latlng": [
+    32.10935,
+    34.80365
+   ],
+   "enNames": [
+    "Tel Aviv University",
+    "University",
+    "TAU"
+   ],
+   "heNames": [
+    "אוניברסיטת תל אביב",
+    "אוניברסיטה",
+    "אוניברסיטת ת\"א"
+   ]
+  },
+  {
+   "id": "expo",
+   "en": "Expo Tel Aviv",
+   "he": "מרכז הירידים",
+   "region": "north",
+   "area": 0.4,
+   "borders": [
+    "tel-aviv-university",
+    "yarkon-park",
+    "maoz-aviv"
+   ],
+   "latlng": [
+    32.1066,
+    34.8094
+   ],
+   "enNames": [
+    "Expo Tel Aviv",
+    "Expo",
+    "Fairgrounds",
+    "Exhibition Grounds"
+   ],
+   "heNames": [
+    "מרכז הירידים",
+    "גני התערוכה",
+    "אקספו"
+   ]
+  },
+  {
+   "id": "yarkon-park",
+   "en": "Yarkon Park",
+   "he": "פארק הירקון",
+   "region": "north",
+   "area": 3.79,
+   "borders": [
+    "sde-dov",
+    "kochav-hatzafon",
+    "tel-aviv-university",
+    "expo",
+    "maoz-aviv",
+    "hadar-yosef",
+    "neve-sharet",
+    "neve-dan",
+    "ramat-hahayal",
+    "atidim",
+    "tel-aviv-port",
+    "old-north-north",
+    "bavli",
+    "new-north-north"
+   ],
+   "latlng": [
+    32.10312,
+    34.81695
+   ],
+   "enNames": [
+    "Yarkon Park",
+    "Park HaYarkon",
+    "HaYarkon Park"
+   ],
+   "heNames": [
+    "פארק הירקון",
+    "גני יהושע"
+   ]
+  },
+  {
+   "id": "tel-baruch-north",
+   "en": "Tel Baruch North",
+   "he": "תל ברוך צפון",
+   "region": "north",
+   "area": 0.25,
+   "borders": [
+    "ramat-aviv-gimel",
+    "tel-baruch",
+    "neot-afeka-b",
+    "kiryat-shaul",
+    "ganei-tzahala"
+   ],
+   "latlng": [
+    32.12297,
+    34.81734
+   ],
+   "enNames": [
+    "Tel Baruch North",
+    "North Tel Baruch"
+   ],
+   "heNames": [
+    "תל ברוך צפון"
+   ]
+  },
+  {
+   "id": "tel-baruch",
+   "en": "Tel Baruch",
+   "he": "תל ברוך",
+   "region": "north",
+   "area": 0.7,
+   "borders": [
+    "ramat-aviv-gimel",
+    "afeka",
+    "tel-aviv-university",
+    "tel-baruch-north",
+    "maoz-aviv",
+    "neot-afeka-b",
+    "neot-afeka-a"
+   ],
+   "latlng": [
+    32.11843,
+    34.81434
+   ],
+   "enNames": [
+    "Tel Baruch"
+   ],
+   "heNames": [
+    "תל ברוך"
+   ]
+  },
+  {
+   "id": "maoz-aviv",
+   "en": "Ma'oz Aviv",
+   "he": "מעוז אביב",
+   "region": "north",
+   "area": 0.31,
+   "borders": [
+    "tel-aviv-university",
+    "expo",
+    "yarkon-park",
+    "tel-baruch",
+    "neot-afeka-a",
+    "hadar-yosef"
+   ],
+   "latlng": [
+    32.11107,
+    34.81383
+   ],
+   "enNames": [
+    "Ma'oz Aviv",
+    "Maoz Aviv"
+   ],
+   "heNames": [
+    "מעוז אביב"
+   ]
+  },
+  {
+   "id": "neot-afeka-b",
+   "en": "Neot Afeka B",
+   "he": "נאות אפקה ב'",
+   "region": "north",
+   "area": 0.33,
+   "borders": [
+    "tel-baruch-north",
+    "tel-baruch",
+    "neot-afeka-a",
+    "ganei-tzahala",
+    "revivim"
+   ],
+   "latlng": [
+    32.1192,
+    34.82267
+   ],
+   "enNames": [
+    "Neot Afeka B",
+    "Neot Afeka Bet"
+   ],
+   "heNames": [
+    "נאות אפקה ב'",
+    "נאות אפקה ב"
+   ]
+  },
+  {
+   "id": "neot-afeka-a",
+   "en": "Neot Afeka A",
+   "he": "נאות אפקה א'",
+   "region": "north",
+   "area": 0.35,
+   "borders": [
+    "tel-baruch",
+    "maoz-aviv",
+    "neot-afeka-b",
+    "hadar-yosef",
+    "revivim",
+    "neve-dan"
+   ],
+   "latlng": [
+    32.11496,
+    34.82114
+   ],
+   "enNames": [
+    "Neot Afeka A",
+    "Neot Afeka Alef"
+   ],
+   "heNames": [
+    "נאות אפקה א'",
+    "נאות אפקה א"
+   ]
+  },
+  {
+   "id": "hadar-yosef",
+   "en": "Hadar Yosef",
+   "he": "הדר יוסף",
+   "region": "north",
+   "area": 0.72,
+   "borders": [
+    "yarkon-park",
+    "maoz-aviv",
+    "neot-afeka-a",
+    "neve-dan"
+   ],
+   "latlng": [
+    32.10939,
+    34.82093
+   ],
+   "enNames": [
+    "Hadar Yosef"
+   ],
+   "heNames": [
+    "הדר יוסף"
+   ]
+  },
+  {
+   "id": "kiryat-shaul",
+   "en": "Kiryat Shaul",
+   "he": "קריית שאול",
+   "region": "north",
+   "area": 0.35,
+   "borders": [
+    "tel-baruch-north",
+    "hamashtela",
+    "ganei-tzahala"
+   ],
+   "latlng": [
+    32.12801,
+    34.82377
+   ],
+   "enNames": [
+    "Kiryat Shaul",
+    "Qiryat Shaul"
+   ],
+   "heNames": [
+    "קריית שאול",
+    "קרית שאול"
+   ]
+  },
+  {
+   "id": "hamashtela",
+   "en": "HaMashtela",
+   "he": "המשתלה",
+   "region": "north",
+   "area": 0.29,
+   "borders": [
+    "kiryat-shaul",
+    "ganei-tzahala",
+    "tzahala"
+   ],
+   "latlng": [
+    32.12689,
+    34.83213
+   ],
+   "enNames": [
+    "HaMashtela",
+    "Mashtela"
+   ],
+   "heNames": [
+    "המשתלה"
+   ]
+  },
+  {
+   "id": "ganei-tzahala",
+   "en": "Ganei Tzahala",
+   "he": "גני צהלה",
+   "region": "north",
+   "area": 0.47,
+   "borders": [
+    "tel-baruch-north",
+    "neot-afeka-b",
+    "kiryat-shaul",
+    "hamashtela",
+    "tzahala",
+    "revivim"
+   ],
+   "latlng": [
+    32.12244,
+    34.82816
+   ],
+   "enNames": [
+    "Ganei Tzahala",
+    "Ramot Tzahala",
+    "Ganei Zahala"
+   ],
+   "heNames": [
+    "גני צהלה",
+    "רמות צהלה"
+   ]
+  },
+  {
+   "id": "tzahala",
+   "en": "Tzahala",
+   "he": "צהלה",
+   "region": "north",
+   "area": 0.56,
+   "borders": [
+    "hamashtela",
+    "ganei-tzahala",
+    "neve-sharet",
+    "revivim",
+    "ramat-hahayal"
+   ],
+   "latlng": [
+    32.12233,
+    34.83563
+   ],
+   "enNames": [
+    "Tzahala",
+    "Zahala"
+   ],
+   "heNames": [
+    "צהלה"
+   ]
+  },
+  {
+   "id": "neve-sharet",
+   "en": "Neve Sharet",
+   "he": "נווה שרת",
+   "region": "north",
+   "area": 0.4,
+   "borders": [
+    "yarkon-park",
+    "tzahala",
+    "ramat-hahayal",
+    "atidim"
+   ],
+   "latlng": [
+    32.11876,
+    34.84084
+   ],
+   "enNames": [
+    "Neve Sharet"
+   ],
+   "heNames": [
+    "נווה שרת",
+    "נוה שרת"
+   ]
+  },
+  {
+   "id": "revivim",
+   "en": "Revivim",
+   "he": "רביבים",
+   "region": "north",
+   "area": 0.38,
+   "borders": [
+    "neot-afeka-b",
+    "neot-afeka-a",
+    "ganei-tzahala",
+    "tzahala",
+    "neve-dan",
+    "ramat-hahayal"
+   ],
+   "latlng": [
+    32.11666,
+    34.82943
+   ],
+   "enNames": [
+    "Revivim"
+   ],
+   "heNames": [
+    "רביבים"
+   ]
+  },
+  {
+   "id": "neve-dan",
+   "en": "Neve Dan",
+   "he": "נווה דן",
+   "region": "north",
+   "area": 0.41,
+   "borders": [
+    "yarkon-park",
+    "neot-afeka-a",
+    "hadar-yosef",
+    "revivim",
+    "ramat-hahayal"
+   ],
+   "latlng": [
+    32.11142,
+    34.8289
+   ],
+   "enNames": [
+    "Neve Dan"
+   ],
+   "heNames": [
+    "נווה דן",
+    "נוה דן"
+   ]
+  },
+  {
+   "id": "ramat-hahayal",
+   "en": "Ramat HaHayal",
+   "he": "רמת החייל",
+   "region": "north",
+   "area": 0.73,
+   "borders": [
+    "yarkon-park",
+    "tzahala",
+    "neve-sharet",
+    "revivim",
+    "neve-dan",
+    "atidim"
+   ],
+   "latlng": [
+    32.1126,
+    34.83519
+   ],
+   "enNames": [
+    "Ramat HaHayal",
+    "Ramat Hachayal",
+    "Ramat HaChayal"
+   ],
+   "heNames": [
+    "רמת החייל"
+   ]
+  },
+  {
+   "id": "atidim",
+   "en": "Atidim",
+   "he": "עתידים",
+   "region": "north",
+   "area": 0.52,
+   "borders": [
+    "yarkon-park",
+    "neve-sharet",
+    "ramat-hahayal"
+   ],
+   "latlng": [
+    32.11102,
+    34.8406
+   ],
+   "enNames": [
+    "Atidim",
+    "Atidim Park"
+   ],
+   "heNames": [
+    "עתידים"
+   ]
+  },
+  {
+   "id": "tel-aviv-port",
+   "en": "Tel Aviv Port",
+   "he": "נמל תל אביב",
+   "region": "center",
+   "area": 0.21,
+   "borders": [
+    "sde-dov",
+    "yarkon-park",
+    "old-north-north"
+   ],
+   "latlng": [
+    32.09907,
+    34.77532
+   ],
+   "enNames": [
+    "Tel Aviv Port",
+    "Namal",
+    "The Port",
+    "Port"
+   ],
+   "heNames": [
+    "נמל תל אביב",
+    "הנמל",
+    "נמל ת\"א"
+   ]
+  },
+  {
+   "id": "old-north-north",
+   "en": "Old North (north)",
+   "he": "הצפון הישן (צפון)",
+   "region": "center",
+   "area": 1.81,
+   "borders": [
+    "yarkon-park",
+    "tel-aviv-port",
+    "old-north-south",
+    "new-north-north",
+    "kikar-hamedina",
+    "new-north-south"
+   ],
+   "latlng": [
+    32.08972,
+    34.77625
+   ],
+   "enNames": [
+    "Old North (north)",
+    "Northern Old North"
+   ],
+   "heNames": [
+    "הצפון הישן (צפון)",
+    "הצפון הישן החלק הצפוני"
+   ]
+  },
+  {
+   "id": "old-north-south",
+   "en": "Old North (south)",
+   "he": "הצפון הישן (דרום)",
+   "region": "center",
+   "area": 1.35,
+   "borders": [
+    "old-north-north",
+    "new-north-south",
+    "lev-hair",
+    "sarona"
+   ],
+   "latlng": [
+    32.07878,
+    34.77485
+   ],
+   "enNames": [
+    "Old North (south)",
+    "Southern Old North"
+   ],
+   "heNames": [
+    "הצפון הישן (דרום)",
+    "הצפון הישן החלק הדרומי"
+   ]
+  },
+  {
+   "id": "bavli",
+   "en": "Bavli",
+   "he": "בבלי",
+   "region": "center",
+   "area": 0.77,
+   "borders": [
+    "yarkon-park",
+    "new-north-north",
+    "tzamarot-ayalon"
+   ],
+   "latlng": [
+    32.09538,
+    34.79912
+   ],
+   "enNames": [
+    "Bavli"
+   ],
+   "heNames": [
+    "בבלי"
+   ]
+  },
+  {
+   "id": "new-north-north",
+   "en": "New North (north)",
+   "he": "הצפון החדש (צפון)",
+   "region": "center",
+   "area": 0.69,
+   "borders": [
+    "yarkon-park",
+    "old-north-north",
+    "bavli",
+    "kikar-hamedina"
+   ],
+   "latlng": [
+    32.09388,
+    34.78912
+   ],
+   "enNames": [
+    "New North (north)",
+    "Northern New North"
+   ],
+   "heNames": [
+    "הצפון החדש (צפון)",
+    "הצפון החדש החלק הצפוני"
+   ]
+  },
+  {
+   "id": "kikar-hamedina",
+   "en": "Kikar HaMedina",
+   "he": "כיכר המדינה",
+   "region": "center",
+   "area": 0.98,
+   "borders": [
+    "old-north-north",
+    "new-north-north",
+    "new-north-south",
+    "tzamarot-ayalon"
+   ],
+   "latlng": [
+    32.08739,
+    34.78925
+   ],
+   "enNames": [
+    "Kikar HaMedina",
+    "Medina Square",
+    "HaMedina Square"
+   ],
+   "heNames": [
+    "כיכר המדינה",
+    "ככר המדינה"
+   ]
+  },
+  {
+   "id": "new-north-south",
+   "en": "New North (south)",
+   "he": "הצפון החדש (דרום)",
+   "region": "center",
+   "area": 0.96,
+   "borders": [
+    "old-north-north",
+    "old-north-south",
+    "kikar-hamedina",
+    "tzamarot-ayalon",
+    "sarona"
+   ],
+   "latlng": [
+    32.08036,
+    34.7868
+   ],
+   "enNames": [
+    "New North (south)",
+    "Southern New North"
+   ],
+   "heNames": [
+    "הצפון החדש (דרום)",
+    "הצפון החדש החלק הדרומי"
+   ]
+  },
+  {
+   "id": "tzamarot-ayalon",
+   "en": "Tzameret Ayalon",
+   "he": "צמרות איילון",
+   "region": "center",
+   "area": 0.55,
+   "borders": [
+    "bavli",
+    "kikar-hamedina",
+    "new-north-south",
+    "montefiore"
+   ],
+   "latlng": [
+    32.0855,
+    34.79737
+   ],
+   "enNames": [
+    "Tzameret Ayalon",
+    "Tzamarot Ayalon",
+    "Tzameret",
+    "Park Tzameret"
+   ],
+   "heNames": [
+    "צמרות איילון",
+    "פארק צמרת",
+    "צמרת"
+   ]
+  },
+  {
+   "id": "lev-hair",
+   "en": "City Center",
+   "he": "לב העיר",
+   "region": "center",
+   "area": 1.98,
+   "borders": [
+    "old-north-south",
+    "kerem-hateimanim",
+    "sarona",
+    "montefiore",
+    "neve-tzedek",
+    "florentin",
+    "neve-shaanan"
+   ],
+   "latlng": [
+    32.06865,
+    34.77385
+   ],
+   "enNames": [
+    "City Center",
+    "Lev Tel Aviv",
+    "Lev HaIr",
+    "Heart of Tel Aviv"
+   ],
+   "heNames": [
+    "לב העיר",
+    "לב תל אביב",
+    "לב ת\"א"
+   ]
+  },
+  {
+   "id": "kerem-hateimanim",
+   "en": "Kerem HaTeimanim",
+   "he": "כרם התימנים",
+   "region": "center",
+   "area": 0.39,
+   "borders": [
+    "lev-hair",
+    "neve-tzedek"
+   ],
+   "latlng": [
+    32.07034,
+    34.76616
+   ],
+   "enNames": [
+    "Kerem HaTeimanim",
+    "Yemenite Quarter",
+    "Kerem"
+   ],
+   "heNames": [
+    "כרם התימנים"
+   ]
+  },
+  {
+   "id": "sarona",
+   "en": "Sarona",
+   "he": "שרונה",
+   "region": "center",
+   "area": 0.72,
+   "borders": [
+    "old-north-south",
+    "new-north-south",
+    "lev-hair",
+    "montefiore"
+   ],
+   "latlng": [
+    32.07271,
+    34.78631
+   ],
+   "enNames": [
+    "Sarona",
+    "Ganei Sarona"
+   ],
+   "heNames": [
+    "שרונה",
+    "גני שרונה"
+   ]
+  },
+  {
+   "id": "montefiore",
+   "en": "Montefiore",
+   "he": "מונטיפיורי",
+   "region": "center",
+   "area": 1.13,
+   "borders": [
+    "tzamarot-ayalon",
+    "lev-hair",
+    "sarona",
+    "neve-shaanan",
+    "nahalat-yitzhak",
+    "bitzaron",
+    "yad-eliyahu"
+   ],
+   "latlng": [
+    32.068,
+    34.78867
+   ],
+   "enNames": [
+    "Montefiore"
+   ],
+   "heNames": [
+    "מונטיפיורי",
+    "מונטפיורי"
+   ]
+  },
+  {
+   "id": "neve-tzedek",
+   "en": "Neve Tzedek",
+   "he": "נווה צדק",
+   "region": "south",
+   "area": 0.9,
+   "borders": [
+    "lev-hair",
+    "kerem-hateimanim",
+    "north-jaffa",
+    "florentin"
+   ],
+   "latlng": [
+    32.0623,
+    34.76364
+   ],
+   "enNames": [
+    "Neve Tzedek",
+    "Neve Zedek"
+   ],
+   "heNames": [
+    "נווה צדק",
+    "נוה צדק"
+   ]
+  },
+  {
+   "id": "north-jaffa",
+   "en": "North Jaffa",
+   "he": "צפון יפו",
+   "region": "south",
+   "area": 0.84,
+   "borders": [
+    "neve-tzedek",
+    "givat-herzl",
+    "old-jaffa",
+    "tzahalon",
+    "dakar",
+    "florentin"
+   ],
+   "latlng": [
+    32.05329,
+    34.75978
+   ],
+   "enNames": [
+    "North Jaffa",
+    "North Yafo",
+    "Manshiyya"
+   ],
+   "heNames": [
+    "צפון יפו"
+   ]
+  },
+  {
+   "id": "givat-herzl",
+   "en": "Givat Herzl",
+   "he": "גבעת הרצל",
+   "region": "south",
+   "area": 0.62,
+   "borders": [
+    "north-jaffa",
+    "neve-ofer",
+    "florentin",
+    "neve-shaanan",
+    "shapira",
+    "park-hahurshot"
+   ],
+   "latlng": [
+    32.05144,
+    34.76902
+   ],
+   "enNames": [
+    "Givat Herzl",
+    "Jaffa Industrial Zone"
+   ],
+   "heNames": [
+    "גבעת הרצל"
+   ]
+  },
+  {
+   "id": "old-jaffa",
+   "en": "Old Jaffa",
+   "he": "יפו העתיקה",
+   "region": "south",
+   "area": 0.32,
+   "borders": [
+    "north-jaffa",
+    "ajami"
+   ],
+   "latlng": [
+    32.05303,
+    34.75149
+   ],
+   "enNames": [
+    "Old Jaffa",
+    "Jaffa Port",
+    "Old Yafo",
+    "Jaffa"
+   ],
+   "heNames": [
+    "יפו העתיקה",
+    "נמל יפו",
+    "יפו"
+   ]
+  },
+  {
+   "id": "ajami",
+   "en": "Ajami",
+   "he": "עג'מי",
+   "region": "south",
+   "area": 1.06,
+   "borders": [
+    "old-jaffa",
+    "tzahalon",
+    "jaffa-c"
+   ],
+   "latlng": [
+    32.04247,
+    34.74812
+   ],
+   "enNames": [
+    "Ajami",
+    "Givat Aliya",
+    "Givat Aliyah"
+   ],
+   "heNames": [
+    "עג'מי",
+    "עגמי",
+    "גבעת עליה",
+    "גבעת עלייה"
+   ]
+  },
+  {
+   "id": "tzahalon",
+   "en": "Tzahalon",
+   "he": "צהלון",
+   "region": "south",
+   "area": 0.7,
+   "borders": [
+    "north-jaffa",
+    "ajami",
+    "jaffa-c",
+    "dakar"
+   ],
+   "latlng": [
+    32.04404,
+    34.75465
+   ],
+   "enNames": [
+    "Tzahalon",
+    "Shikunei Hisachon",
+    "Tsahalon"
+   ],
+   "heNames": [
+    "צהלון",
+    "שיכוני חיסכון",
+    "שיכוני חסכון"
+   ]
+  },
+  {
+   "id": "jaffa-c",
+   "en": "Jaffa C",
+   "he": "יפו ג'",
+   "region": "south",
+   "area": 0.45,
+   "borders": [
+    "ajami",
+    "tzahalon",
+    "dakar",
+    "jaffa-d"
+   ],
+   "latlng": [
+    32.034,
+    34.74972
+   ],
+   "enNames": [
+    "Jaffa C",
+    "Jaffa Gimel",
+    "Yafo Gimel",
+    "Neve Golan"
+   ],
+   "heNames": [
+    "יפו ג'",
+    "יפו ג",
+    "נווה גולן",
+    "נוה גולן"
+   ]
+  },
+  {
+   "id": "dakar",
+   "en": "Dakar",
+   "he": "דקר",
+   "region": "south",
+   "area": 0.67,
+   "borders": [
+    "north-jaffa",
+    "tzahalon",
+    "jaffa-c",
+    "jaffa-d",
+    "neve-ofer"
+   ],
+   "latlng": [
+    32.04325,
+    34.75976
+   ],
+   "enNames": [
+    "Dakar",
+    "Jaffa College",
+    "Tel Aviv-Yafo College"
+   ],
+   "heNames": [
+    "דקר",
+    "מכללת יפו",
+    "מכללת תל אביב יפו"
+   ]
+  },
+  {
+   "id": "jaffa-d",
+   "en": "Jaffa D",
+   "he": "יפו ד'",
+   "region": "south",
+   "area": 0.38,
+   "borders": [
+    "jaffa-c",
+    "dakar"
+   ],
+   "latlng": [
+    32.03416,
+    34.75535
+   ],
+   "enNames": [
+    "Jaffa D",
+    "Jaffa Dalet",
+    "Yafo Dalet",
+    "Givat HaTmarim"
+   ],
+   "heNames": [
+    "יפו ד'",
+    "יפו ד",
+    "גבעת התמרים"
+   ]
+  },
+  {
+   "id": "neve-ofer",
+   "en": "Neve Ofer",
+   "he": "נווה עופר",
+   "region": "south",
+   "area": 0.86,
+   "borders": [
+    "givat-herzl",
+    "dakar",
+    "holon-junction",
+    "park-hahurshot"
+   ],
+   "latlng": [
+    32.04121,
+    34.76563
+   ],
+   "enNames": [
+    "Neve Ofer",
+    "Tel Kabir"
+   ],
+   "heNames": [
+    "נווה עופר",
+    "נוה עופר",
+    "תל כביר"
+   ]
+  },
+  {
+   "id": "holon-junction",
+   "en": "Holon Junction",
+   "he": "צומת חולון",
+   "region": "south",
+   "area": 0.58,
+   "borders": [
+    "neve-ofer",
+    "park-hahurshot",
+    "kiryat-shalom"
+   ],
+   "latlng": [
+    32.03773,
+    34.7729
+   ],
+   "enNames": [
+    "Holon Junction",
+    "Holon Junction Business Park"
+   ],
+   "heNames": [
+    "צומת חולון",
+    "אזור תעסוקה צומת חולון"
+   ]
+  },
+  {
+   "id": "florentin",
+   "en": "Florentin",
+   "he": "פלורנטין",
+   "region": "south",
+   "area": 0.45,
+   "borders": [
+    "lev-hair",
+    "neve-tzedek",
+    "north-jaffa",
+    "givat-herzl",
+    "neve-shaanan"
+   ],
+   "latlng": [
+    32.05757,
+    34.76929
+   ],
+   "enNames": [
+    "Florentin",
+    "Florentine"
+   ],
+   "heNames": [
+    "פלורנטין"
+   ]
+  },
+  {
+   "id": "neve-shaanan",
+   "en": "Neve Sha'anan",
+   "he": "נווה שאנן",
+   "region": "south",
+   "area": 0.85,
+   "borders": [
+    "lev-hair",
+    "montefiore",
+    "givat-herzl",
+    "florentin",
+    "shapira",
+    "yad-eliyahu"
+   ],
+   "latlng": [
+    32.05777,
+    34.77928
+   ],
+   "enNames": [
+    "Neve Sha'anan",
+    "Neve Shaanan"
+   ],
+   "heNames": [
+    "נווה שאנן",
+    "נוה שאנן"
+   ]
+  },
+  {
+   "id": "shapira",
+   "en": "Shapira",
+   "he": "שפירא",
+   "region": "south",
+   "area": 0.82,
+   "borders": [
+    "givat-herzl",
+    "neve-shaanan",
+    "park-hahurshot",
+    "kiryat-shalom",
+    "yad-eliyahu",
+    "hatikva",
+    "ezra"
+   ],
+   "latlng": [
+    32.05086,
+    34.78037
+   ],
+   "enNames": [
+    "Shapira",
+    "Shapiro"
+   ],
+   "heNames": [
+    "שפירא"
+   ]
+  },
+  {
+   "id": "park-hahurshot",
+   "en": "Park HaHurshot",
+   "he": "פארק החורשות",
+   "region": "south",
+   "area": 0.28,
+   "borders": [
+    "givat-herzl",
+    "neve-ofer",
+    "holon-junction",
+    "shapira",
+    "kiryat-shalom"
+   ],
+   "latlng": [
+    32.04712,
+    34.77074
+   ],
+   "enNames": [
+    "Park HaHurshot",
+    "HaHurshot Park",
+    "Groves Park"
+   ],
+   "heNames": [
+    "פארק החורשות"
+   ]
+  },
+  {
+   "id": "kiryat-shalom",
+   "en": "Kiryat Shalom",
+   "he": "קריית שלום",
+   "region": "south",
+   "area": 0.94,
+   "borders": [
+    "holon-junction",
+    "shapira",
+    "park-hahurshot"
+   ],
+   "latlng": [
+    32.0442,
+    34.77779
+   ],
+   "enNames": [
+    "Kiryat Shalom",
+    "Qiryat Shalom"
+   ],
+   "heNames": [
+    "קריית שלום",
+    "קרית שלום"
+   ]
+  },
+  {
+   "id": "nahalat-yitzhak",
+   "en": "Nahalat Yitzhak",
+   "he": "נחלת יצחק",
+   "region": "east",
+   "area": 0.56,
+   "borders": [
+    "montefiore",
+    "bitzaron"
+   ],
+   "latlng": [
+    32.07501,
+    34.79822
+   ],
+   "enNames": [
+    "Nahalat Yitzhak",
+    "Nachalat Yitzhak"
+   ],
+   "heNames": [
+    "נחלת יצחק"
+   ]
+  },
+  {
+   "id": "bitzaron",
+   "en": "Bitzaron",
+   "he": "ביצרון",
+   "region": "east",
+   "area": 0.7,
+   "borders": [
+    "montefiore",
+    "nahalat-yitzhak",
+    "tel-haim",
+    "yad-eliyahu"
+   ],
+   "latlng": [
+    32.06778,
+    34.79688
+   ],
+   "enNames": [
+    "Bitzaron",
+    "Ramat Yisrael",
+    "Bizaron"
+   ],
+   "heNames": [
+    "ביצרון",
+    "רמת ישראל"
+   ]
+  },
+  {
+   "id": "tel-haim",
+   "en": "Tel Haim",
+   "he": "תל חיים",
+   "region": "east",
+   "area": 0.37,
+   "borders": [
+    "bitzaron",
+    "ramat-hatayasim",
+    "orot",
+    "yad-eliyahu"
+   ],
+   "latlng": [
+    32.06284,
+    34.80228
+   ],
+   "enNames": [
+    "Tel Haim",
+    "Tel Chaim"
+   ],
+   "heNames": [
+    "תל חיים"
+   ]
+  },
+  {
+   "id": "ramat-hatayasim",
+   "en": "Ramat HaTayasim",
+   "he": "רמת הטייסים",
+   "region": "east",
+   "area": 0.33,
+   "borders": [
+    "tel-haim",
+    "orot",
+    "neve-hen"
+   ],
+   "latlng": [
+    32.05839,
+    34.80778
+   ],
+   "enNames": [
+    "Ramat HaTayasim",
+    "Ramat Hatayasim"
+   ],
+   "heNames": [
+    "רמת הטייסים"
+   ]
+  },
+  {
+   "id": "orot",
+   "en": "Orot",
+   "he": "אורות",
+   "region": "east",
+   "area": 0.28,
+   "borders": [
+    "tel-haim",
+    "ramat-hatayasim",
+    "yad-eliyahu",
+    "hatikva",
+    "neve-barbur",
+    "neve-eliezer",
+    "neve-hen"
+   ],
+   "latlng": [
+    32.05633,
+    34.80257
+   ],
+   "enNames": [
+    "Orot"
+   ],
+   "heNames": [
+    "אורות"
+   ]
+  },
+  {
+   "id": "yad-eliyahu",
+   "en": "Yad Eliyahu",
+   "he": "יד אליהו",
+   "region": "east",
+   "area": 1.45,
+   "borders": [
+    "montefiore",
+    "neve-shaanan",
+    "shapira",
+    "bitzaron",
+    "tel-haim",
+    "orot",
+    "hatikva"
+   ],
+   "latlng": [
+    32.05869,
+    34.79341
+   ],
+   "enNames": [
+    "Yad Eliyahu"
+   ],
+   "heNames": [
+    "יד אליהו"
+   ]
+  },
+  {
+   "id": "hatikva",
+   "en": "HaTikva",
+   "he": "התקווה",
+   "region": "east",
+   "area": 0.95,
+   "borders": [
+    "shapira",
+    "orot",
+    "yad-eliyahu",
+    "ezra",
+    "kfir",
+    "neve-barbur"
+   ],
+   "latlng": [
+    32.05072,
+    34.79249
+   ],
+   "enNames": [
+    "HaTikva",
+    "Hatikvah",
+    "Shkhunat HaTikva"
+   ],
+   "heNames": [
+    "התקווה",
+    "התקוה",
+    "שכונת התקווה"
+   ]
+  },
+  {
+   "id": "ezra",
+   "en": "Ezra",
+   "he": "עזרא",
+   "region": "east",
+   "area": 0.45,
+   "borders": [
+    "shapira",
+    "hatikva",
+    "livne",
+    "darom-park"
+   ],
+   "latlng": [
+    32.04525,
+    34.79344
+   ],
+   "enNames": [
+    "Ezra",
+    "HaArgazim",
+    "Ezra and HaArgazim"
+   ],
+   "heNames": [
+    "עזרא",
+    "הארגזים"
+   ]
+  },
+  {
+   "id": "livne",
+   "en": "Livne",
+   "he": "לבנה",
+   "region": "east",
+   "area": 0.39,
+   "borders": [
+    "ezra",
+    "darom-park",
+    "kfir",
+    "neve-eliezer",
+    "nir-aviv"
+   ],
+   "latlng": [
+    32.04434,
+    34.80614
+   ],
+   "enNames": [
+    "Livne",
+    "Yedidya",
+    "Livneh"
+   ],
+   "heNames": [
+    "לבנה",
+    "ידידיה"
+   ]
+  },
+  {
+   "id": "darom-park",
+   "en": "Darom Park",
+   "he": "פארק דרום",
+   "region": "east",
+   "area": 1.05,
+   "borders": [
+    "ezra",
+    "livne"
+   ],
+   "latlng": [
+    32.04055,
+    34.80217
+   ],
+   "enNames": [
+    "Darom Park",
+    "Park Darom",
+    "South Park"
+   ],
+   "heNames": [
+    "פארק דרום"
+   ]
+  },
+  {
+   "id": "kfir",
+   "en": "Kfir",
+   "he": "כפיר",
+   "region": "east",
+   "area": 0.26,
+   "borders": [
+    "hatikva",
+    "livne",
+    "neve-barbur",
+    "neve-eliezer"
+   ],
+   "latlng": [
+    32.04782,
+    34.80315
+   ],
+   "enNames": [
+    "Kfir"
+   ],
+   "heNames": [
+    "כפיר"
+   ]
+  },
+  {
+   "id": "neve-barbur",
+   "en": "Neve Barbur",
+   "he": "נווה ברבור",
+   "region": "east",
+   "area": 0.24,
+   "borders": [
+    "orot",
+    "hatikva",
+    "kfir",
+    "neve-eliezer"
+   ],
+   "latlng": [
+    32.05153,
+    34.80278
+   ],
+   "enNames": [
+    "Neve Barbur",
+    "West Kfar Shalem"
+   ],
+   "heNames": [
+    "נווה ברבור",
+    "נוה ברבור",
+    "כפר שלם מערב"
+   ]
+  },
+  {
+   "id": "neve-eliezer",
+   "en": "Neve Eliezer",
+   "he": "נווה אליעזר",
+   "region": "east",
+   "area": 0.33,
+   "borders": [
+    "orot",
+    "livne",
+    "kfir",
+    "neve-barbur",
+    "neve-hen",
+    "nir-aviv"
+   ],
+   "latlng": [
+    32.04988,
+    34.80753
+   ],
+   "enNames": [
+    "Neve Eliezer",
+    "Kfar Shalem",
+    "East Kfar Shalem"
+   ],
+   "heNames": [
+    "נווה אליעזר",
+    "נוה אליעזר",
+    "כפר שלם",
+    "כפר שלם מזרח"
+   ]
+  },
+  {
+   "id": "neve-hen",
+   "en": "Neve Hen",
+   "he": "נווה חן",
+   "region": "east",
+   "area": 0.3,
+   "borders": [
+    "ramat-hatayasim",
+    "orot",
+    "neve-eliezer",
+    "nir-aviv"
+   ],
+   "latlng": [
+    32.05277,
+    34.81002
+   ],
+   "enNames": [
+    "Neve Hen",
+    "Neve Chen"
+   ],
+   "heNames": [
+    "נווה חן",
+    "נוה חן"
+   ]
+  },
+  {
+   "id": "nir-aviv",
+   "en": "Nir Aviv",
+   "he": "ניר אביב",
+   "region": "east",
+   "area": 0.18,
+   "borders": [
+    "livne",
+    "neve-eliezer",
+    "neve-hen"
+   ],
+   "latlng": [
+    32.04716,
+    34.81191
+   ],
+   "enNames": [
+    "Nir Aviv"
+   ],
+   "heNames": [
+    "ניר אביב"
+   ]
+  }
+ ]
+}

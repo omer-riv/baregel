@@ -1,0 +1,22 @@
+// Cloudflare config: a Worker (worker/index.ts) that keeps the daily standings
+// in D1 and serves the built game from dist/ for everything else.
+{
+  "name": "baregel",
+  "compatibility_date": "2026-10-01",
+  "main": "worker/index.ts",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      // wrangler deploy creates this database on first deploy, or binds the
+      // existing one with this name. The Worker creates its table on first use.
+      "database_name": "baregel"
+    }
+  ]
+}
