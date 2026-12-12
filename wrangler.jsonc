@@ -6,6 +6,9 @@
   "main": "worker/index.ts",
   "workers_dev": true,
   "preview_urls": true,
+  // Build dist/ before every deploy or preview, so a plain `wrangler deploy`
+  // (as Workers Builds runs it) has the page to serve.
+  "build": { "command": "npm run build" },
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
